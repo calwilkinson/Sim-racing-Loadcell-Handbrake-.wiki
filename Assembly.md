@@ -28,6 +28,12 @@ After this its time to fit the springs and bushes as shown below, I settled on a
 
 ![PXL_20251123_100422835](https://github.com/user-attachments/assets/dc70cfa3-d7c5-4737-868b-2a11cea52187)
 
+Next up insert the "Grip" into the shaft and secure with 2 x M6 x 16mm bolts, you'll notice a channel towards the back of the grip facing away from the user, this was done on purpose as I intend to trim the Grip in Alcantara and this gives me a place to hide the seam, inlcuded in the design files is a cover for this channel which has 1mm either side to allow for material thickness which is secured by 3 x M4 x 8mm countersunk screws. 
+
+![PXL_20251123_150634614](https://github.com/user-attachments/assets/2288b43d-223d-4081-bc91-f42014b05112)
+![PXL_20251123_150345329](https://github.com/user-attachments/assets/bc511fd3-e55e-4d24-a0e5-af7b86ce4ac5)
+
+
 Now simply pop the top cover on and secure with 4 x M3 x 8mm countersunk screws and its assembled. 
 
 
